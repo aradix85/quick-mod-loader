@@ -1,16 +1,16 @@
-# Kept Mods
+# Quick Mod Loader for Caves of Qud
 
 A mod for [Caves of Qud](https://www.cavesofqud.com/) that makes the game start sooner when you play with many mods.
 
-Qud builds every mod from its source code again each time it starts, one after another. Kept Mods lets it take what it built last time, as long as that would come out the same. With 79 mods the main menu came after 38 seconds instead of two to four minutes. With a few mods there is little to win.
+Qud builds every mod from its source code again each time it starts, one after another. Quick Mod Loader lets it take what it built last time, as long as that would come out the same. With 79 mods the main menu came after 38 seconds instead of two to four minutes. With a few mods there is little to win.
 
 ## Installing
 
 1. Download this repository (Code, Download ZIP) and unpack it.
-2. Copy the folder `KeptMods` into the `Mods` folder of your saves. On Windows that is `%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud\Mods`, on Linux `~/.config/unity3d/Freehold Games/CavesOfQud/Mods`.
+2. Copy the folder `QuickModLoader` into the `Mods` folder of your saves. On Windows that is `%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud\Mods`, on Linux `~/.config/unity3d/Freehold Games/CavesOfQud/Mods`.
 3. The game's option "Allow scripting mods" has to be on, as for every mod with code.
 
-The first start builds everything as usual. From the second one on it is faster. To remove it, delete the folder.
+The first start builds everything as usual. From the second one on it is faster. To remove it, delete the folder. If you have it from when it was called Kept Mods, delete the folder `KeptMods` first.
 
 ## When a mod is built again
 

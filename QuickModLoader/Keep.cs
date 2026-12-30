@@ -8,7 +8,7 @@ using HarmonyLib;
 using RoslynCSharp.Compiler;
 using XRL;
 
-namespace KeptMods
+namespace QuickModLoader
 {
     // The game builds every mod from its source at every start, one after another, which takes minutes with some eighty of them. It
     // writes what comes out to disk and never looks at it again. This takes that, as long as building would give the same.
