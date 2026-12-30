@@ -1,0 +1,7 @@
+{
+	"ID": "KeptMods",
+	"Title": "Kept mods",
+	"Version": "1.0.0",
+	"Description": "Makes the game start sooner: a mod that has not changed is not built from its source again.",
+	"LoadOrder": -10000
+}
