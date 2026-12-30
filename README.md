@@ -10,7 +10,7 @@ Qud builds every mod from its source code again each time it starts, one after a
 2. Copy the folder `QuickModLoader` into the `Mods` folder of your saves. On Windows that is `%USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud\Mods`, on Linux `~/.config/unity3d/Freehold Games/CavesOfQud/Mods`.
 3. The game's option "Allow scripting mods" has to be on, as for every mod with code.
 
-The first start builds everything as usual. From the second one on it is faster. To remove it, delete the folder. If you have it from when it was called Kept Mods, delete the folder `KeptMods` first.
+The first start builds everything as usual. From the second one on it is faster. To remove it, delete the folder.
 
 ## When a mod is built again
 
